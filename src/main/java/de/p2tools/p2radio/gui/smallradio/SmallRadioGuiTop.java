@@ -25,7 +25,6 @@ import de.p2tools.p2radio.controller.config.ProgConfig;
 import de.p2tools.p2radio.controller.config.ProgData;
 import de.p2tools.p2radio.controller.data.collection.CollectionData;
 import de.p2tools.p2radio.controller.data.favourite.FilterFactorySmallGui;
-import de.p2tools.p2radio.controller.picon.PIconFactory;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.control.Button;
@@ -41,7 +40,7 @@ public class SmallRadioGuiTop extends HBox {
     private final Button btnClearFilter = new Button("");
     private final HBox hBoxSearch = new HBox(P2LibConst.DIST_BUTTON);
 
-    private final Button btnClose = new Button();
+    private final Button btnQuitt = new Button();
     private final Button btnRadio = new Button();
     private final ProgData progData;
     private final SmallRadioGuiController smallRadioGuiController;
@@ -58,21 +57,21 @@ public class SmallRadioGuiTop extends HBox {
         setPadding(new Insets(10, 10, 0, 10));
         setAlignment(Pos.CENTER);
         hBoxSearch.setAlignment(Pos.CENTER);
-        getChildren().addAll(btnRadio, P2GuiTools.getHBoxGrower(), hBoxSearch, P2GuiTools.getHBoxGrower(), btnClose);
+        getChildren().addAll(btnRadio, P2GuiTools.getHBoxGrower(), hBoxSearch, P2GuiTools.getHBoxGrower(), btnQuitt);
 
-        btnClose.setTooltip(new Tooltip("Programm beenden"));
-        btnClose.getStyleClass().add("switchOffBtn");
-        btnClose.setOnAction(e -> {
+        btnQuitt.setTooltip(new Tooltip("Programm beenden"));
+        btnQuitt.getStyleClass().add("switchOffBtn");
+        btnQuitt.setOnAction(e -> {
             ProgQuitFactory.quit();
         });
-        btnClose.setMaxWidth(Double.MAX_VALUE);
-        btnClose.setGraphic(PIconFactory.PICON.BTN_SWITCH_OFF.getFontIcon());
+        btnQuitt.setMaxWidth(Double.MAX_VALUE);
+        btnQuitt.setGraphic(P2IconFactory.P2ICON.BTN_QUIT.getFontIcon());
 
         btnRadio.setTooltip(new Tooltip("große Programmoberfläche anzeigen"));
         btnRadio.getStyleClass().add("changeGuiBtn");
         btnRadio.setOnAction(e -> smallRadioGuiController.hide());
         btnRadio.setMaxWidth(Double.MAX_VALUE);
-        btnRadio.setGraphic(PIconFactory.PICON.SMALL_ICON_SMALL.getFontIcon());
+        btnRadio.setGraphic(P2IconFactory.P2ICON.SMALL_GUI_ICON_25.getFontIcon());
 
         btnClearFilter.setTooltip(new Tooltip("Filter löschen"));
         btnClearFilter.setGraphic(P2IconFactory.P2ICON.BTN_CLEAR_FILTER.getFontIcon());

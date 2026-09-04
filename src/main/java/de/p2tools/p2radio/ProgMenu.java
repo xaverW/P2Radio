@@ -16,6 +16,8 @@ package de.p2tools.p2radio;/*
 
 
 import de.p2tools.p2lib.guitools.P2Open;
+import de.p2tools.p2lib.ikonli.P2IconFactory;
+import de.p2tools.p2lib.ikonli.PIconShow;
 import de.p2tools.p2lib.tools.log.P2Logger;
 import de.p2tools.p2lib.tools.shortcut.P2ShortcutWorker;
 import de.p2tools.p2radio.controller.ProgQuitFactory;
@@ -24,7 +26,6 @@ import de.p2tools.p2radio.controller.config.ProgConfig;
 import de.p2tools.p2radio.controller.config.ProgConst;
 import de.p2tools.p2radio.controller.config.ProgData;
 import de.p2tools.p2radio.controller.picon.PIconFactory;
-import de.p2tools.p2radio.controller.picon.PIconShow;
 import de.p2tools.p2radio.controller.tips.TipsDialog;
 import de.p2tools.p2radio.controller.update.SearchProgramUpdate;
 import de.p2tools.p2radio.gui.configdialog.ConfigDialogController;
@@ -33,6 +34,8 @@ import de.p2tools.p2radio.gui.dialog.ResetDialogController;
 import javafx.scene.control.*;
 import javafx.scene.input.MouseButton;
 import org.kordamp.ikonli.javafx.FontIcon;
+
+import java.util.Arrays;
 
 public class ProgMenu extends MenuButton {
     public ProgMenu() {
@@ -83,7 +86,7 @@ public class ProgMenu extends MenuButton {
         final MenuItem miUrlHelp = new MenuItem("Anleitung im Web");
         miUrlHelp.setOnAction(event -> {
             P2Open.openURL(ProgConst.URL_WEBSITE_HELP,
-                    ProgConfig.SYSTEM_PROG_OPEN_URL, PIconFactory.PICON.BTN_DIR_OPEN.getFontIcon());
+                    ProgConfig.SYSTEM_PROG_OPEN_URL, P2IconFactory.P2ICON.BTN_OPEN_DIR.getFontIcon());
         });
 
         final MenuItem miReset = new MenuItem("Einstellungen zurücksetzen");
@@ -98,7 +101,7 @@ public class ProgMenu extends MenuButton {
 
         setTooltip(new Tooltip("Programmeinstellungen anzeigen"));
         getStyleClass().addAll("pFuncBtn", "btnProgMenu");
-        FontIcon node = PIconFactory.PICON.PROG_MENU.getFontIcon();
+        FontIcon node = P2IconFactory.P2ICON.PROG_MENU.getFontIcon();
         node.setScaleX(1.5);
         setGraphic(node);
         getItems().addAll(miConfig, new SeparatorMenuItem(),
@@ -106,12 +109,12 @@ public class ProgMenu extends MenuButton {
                 new SeparatorMenuItem(), miQuit);
 
         if (ProgData.debug) {
+            final MenuItem miIcon = new MenuItem("Icon");
+            miIcon.setOnAction(e -> new PIconShow(Arrays.asList(PIconFactory.PICON.values())));
+
             final MenuItem miSearchAllUpdate = new MenuItem("Alle Programm-Downloads anzeigen");
             miSearchAllUpdate.setOnAction(a -> new SearchProgramUpdate(progData)
                     .searchNewProgramVersion(true, true));
-
-            final MenuItem miIcon = new MenuItem("Icons");
-            miIcon.setOnAction(a -> new PIconShow());
 
             final MenuItem miResetAll = new MenuItem("DATUM und GEMACHT zurücksetzen");
             miResetAll.setOnAction(a -> {
@@ -127,7 +130,7 @@ public class ProgMenu extends MenuButton {
                 ProgConfig.SYSTEM_SEARCH_UPDATE_LAST_DATE.set("2020.01.01"); // letztes Datum, bis zu dem geprüft wurde, wenn leer wird das buildDate genommen
             });
 
-            mHelp.getItems().addAll(new SeparatorMenuItem(), miSearchAllUpdate, miIcon,
+            mHelp.getItems().addAll(new SeparatorMenuItem(), miIcon, miSearchAllUpdate,
                     miResetAll, miResetTodayDone, miResetLastSearch);
         }
     }

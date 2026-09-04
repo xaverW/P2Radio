@@ -20,6 +20,7 @@ import de.p2tools.p2lib.dialogs.dialog.P2DialogExtra;
 import de.p2tools.p2lib.guitools.P2GuiTools;
 import de.p2tools.p2lib.guitools.P2Hyperlink;
 import de.p2tools.p2lib.guitools.grid.P2GridConstraints;
+import de.p2tools.p2lib.ikonli.P2IconFactory;
 import de.p2tools.p2lib.tools.date.P2LDateFactory;
 import de.p2tools.p2lib.tools.date.P2LDateTimeFactory;
 import de.p2tools.p2radio.controller.config.ProgConfig;
@@ -129,7 +130,7 @@ public class StationInfoDialogController extends P2DialogExtra {
         });
 
         btnPrev.setTooltip(new Tooltip("Vorherigen Sender in der Tabelle anzeigen"));
-        btnPrev.setGraphic(PIconFactory.PICON.BTN_PREV.getFontIcon());
+        btnPrev.setGraphic(P2IconFactory.P2ICON.BTN_PREV.getFontIcon());
         btnPrev.setOnAction(event -> {
             if (ProgConfig.SYSTEM_SMALL_RADIO.getValue()) {
                 //dann ist das kleine Fenster offen
@@ -151,7 +152,7 @@ public class StationInfoDialogController extends P2DialogExtra {
         });
 
         btnNext.setTooltip(new Tooltip("Nächsten Sender in der Tabelle anzeigen"));
-        btnNext.setGraphic(PIconFactory.PICON.BTN_NEXT.getFontIcon());
+        btnNext.setGraphic(P2IconFactory.P2ICON.BTN_NEXT.getFontIcon());
         btnNext.setOnAction(event -> {
             if (ProgConfig.SYSTEM_SMALL_RADIO.getValue()) {
                 //dann ist das kleine Fenster offen
@@ -173,7 +174,7 @@ public class StationInfoDialogController extends P2DialogExtra {
         });
 
         btnStart.setTooltip(new Tooltip("Sender abspielen"));
-        btnStart.setGraphic(PIconFactory.PICON.BTN_PLAY.getFontIcon());
+        btnStart.setGraphic(P2IconFactory.P2ICON.BTN_PLAY.getFontIcon());
         btnStart.setOnAction(event -> {
             switch (ProgConfig.SYSTEM_LAST_TAB_STATION.get()) {
                 case 0:
@@ -189,7 +190,7 @@ public class StationInfoDialogController extends P2DialogExtra {
         });
 
         btnStop.setTooltip(new Tooltip("alle laufenden Sender stoppen"));
-        btnStop.setGraphic(PIconFactory.PICON.BTN_STOP_PLAY.getFontIcon());
+        btnStop.setGraphic(P2IconFactory.P2ICON.BTN_STOP.getFontIcon());
         btnStop.setOnAction(event -> StartFactory.stopStation());
 
         initUrl();

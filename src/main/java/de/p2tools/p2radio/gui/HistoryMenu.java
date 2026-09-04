@@ -16,6 +16,7 @@
 
 package de.p2tools.p2radio.gui;
 
+import de.p2tools.p2lib.ikonli.P2IconFactory;
 import de.p2tools.p2lib.tools.shortcut.P2ShortcutWorker;
 import de.p2tools.p2radio.controller.config.PShortCut;
 import de.p2tools.p2radio.controller.config.ProgConfig;
@@ -58,13 +59,13 @@ public class HistoryMenu {
 
         final ToolBarButton btStart = new ToolBarButton(vBox,
                 "markierten Sender abspielen", "markierten Sender abspielen",
-                PIconFactory.PICON.TOOLBAR_BTN_PLAY.getFontIcon());
+                P2IconFactory.P2ICON.BTN_PLAY_25.getFontIcon());
         final ToolBarButton btStop = new ToolBarButton(vBox,
                 "alle laufenden Sender stoppen", "alle laufenden Sender stoppen",
-                PIconFactory.PICON.TOOLBAR_BTN_STOP.getFontIcon());
+                P2IconFactory.P2ICON.BTN_STOP_25.getFontIcon());
         final ToolBarButton btDel = new ToolBarButton(vBox,
                 "markierte Sender aus der History löschen", "markierte Sender aus der History löschen",
-                PIconFactory.PICON.TOOLBAR_BTN_ABO_DEL.getFontIcon());
+                P2IconFactory.P2ICON.BTN_CLEAR_25.getFontIcon());
 
         vBoxSpace = new VBox();
         vBoxSpace.setMaxHeight(10);
@@ -76,7 +77,7 @@ public class HistoryMenu {
                 PIconFactory.PICON.TOOLBAR_BTN_SELECT.getFontIcon());
         final ToolBarButton btInfo = new ToolBarButton(vBox,
                 "Senderinfo-Dialog anzeigen", "Senderinfo-Dialog anzeigen",
-                PIconFactory.PICON.TOOLBAR_BTN_INFO.getFontIcon());
+                P2IconFactory.P2ICON.BTN_INFO_25.getFontIcon());
 
         btStart.setOnAction(a -> progData.historyGuiPack.getHistoryGuiController().playStation());
         btStop.setOnAction(a -> StartFactory.stopStation());
@@ -88,7 +89,7 @@ public class HistoryMenu {
     private void initMenu() {
         final MenuButton mb = new MenuButton("");
         mb.setTooltip(new Tooltip("History-Menü anzeigen"));
-        mb.setGraphic(PIconFactory.PICON.TAB_MENU.getFontIcon());
+        mb.setGraphic(P2IconFactory.P2ICON.TAB_MENU.getFontIcon());
         mb.getStyleClass().addAll("pFuncBtn", "btnProgMenu", "btnProgMenuSmall");
 
         final boolean moreSets = progData.setDataList.size() > 1;

@@ -17,13 +17,13 @@
 package de.p2tools.p2radio;
 
 import de.p2tools.p2lib.guitools.P2Button;
+import de.p2tools.p2lib.ikonli.P2IconFactory;
 import de.p2tools.p2lib.p2event.P2Event;
 import de.p2tools.p2lib.p2event.P2Listener;
 import de.p2tools.p2lib.tools.log.P2Log;
 import de.p2tools.p2radio.controller.config.PEvents;
 import de.p2tools.p2radio.controller.config.ProgConfig;
 import de.p2tools.p2radio.controller.config.ProgData;
-import de.p2tools.p2radio.controller.picon.PIconFactory;
 import de.p2tools.p2radio.gui.FavouriteGuiPack;
 import de.p2tools.p2radio.gui.HistoryGuiPack;
 import de.p2tools.p2radio.gui.StationGuiPack;
@@ -40,7 +40,7 @@ import javafx.scene.layout.*;
 public class P2RadioController extends StackPane {
 
     private final ProgData progData;
-    private final Button btnSmallRadio = P2Button.getButton(PIconFactory.PICON.SMALL_ICON_BIG.getFontIcon(), "Kleine Senderübersicht anzeigen");
+    private final Button btnSmallRadio = P2Button.getButton(P2IconFactory.P2ICON.SMALL_GUI_ICON_30.getFontIcon(), "Kleine Senderübersicht anzeigen");
     private final Button btnStation = new Button("Sender");
     private final Button btnFavourite = new Button("Favoriten");
     private final Button btnHistory = new Button("History");
@@ -128,7 +128,7 @@ public class P2RadioController extends StackPane {
         progData.maskerPane.toFront();
         Button btnStop = progData.maskerPane.getButton();
         progData.maskerPane.setButtonText("");
-        btnStop.setGraphic(PIconFactory.PICON.BTN_CLEAR.getFontIcon());
+        btnStop.setGraphic(P2IconFactory.P2ICON.BTN_CLEAR.getFontIcon());
         btnStop.setOnAction(a -> progData.worker.setStop(true));
     }
 

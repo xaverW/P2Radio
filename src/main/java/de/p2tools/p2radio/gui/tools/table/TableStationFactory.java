@@ -2,6 +2,7 @@ package de.p2tools.p2radio.gui.tools.table;
 
 import de.p2tools.p2lib.P2LibConst;
 import de.p2tools.p2lib.guitools.P2Hyperlink;
+import de.p2tools.p2lib.ikonli.P2IconFactory;
 import de.p2tools.p2lib.tools.date.P2LDateFactory;
 import de.p2tools.p2lib.tools.date.P2LDateTimeFactory;
 import de.p2tools.p2radio.controller.config.ProgColorList;
@@ -13,7 +14,6 @@ import de.p2tools.p2radio.controller.data.favourite.FavouriteFactory;
 import de.p2tools.p2radio.controller.data.history.HistoryFactory;
 import de.p2tools.p2radio.controller.data.start.StartFactory;
 import de.p2tools.p2radio.controller.data.station.StationData;
-import de.p2tools.p2radio.controller.picon.PIconFactory;
 import javafx.event.ActionEvent;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
@@ -152,7 +152,7 @@ public class TableStationFactory {
                     for (int i = 0; i < FavouriteConstants.MAX_FAVOURITE_GRADE; ++i) {
                         if (item.longValue() > i) {
                             Label l = new Label();
-                            l.setGraphic(PIconFactory.PICON.TABLE_GRADE.getFontIcon());
+                            l.setGraphic(P2IconFactory.P2ICON.BTN_GRADE.getFontIcon());
                             hBox.getChildren().add(l);
                         }
                     }
@@ -256,7 +256,7 @@ public class TableStationFactory {
                     //stoppen
                     final Button btnStop = new Button("");
                     btnStop.getStyleClass().addAll("pFuncBtn", "btnTable");
-                    btnStop.setGraphic(PIconFactory.PICON.TABLE_STOP_PLAY.getFontIcon());
+                    btnStop.setGraphic(P2IconFactory.P2ICON.BTN_STOP.getFontIcon());
                     btnStop.setTooltip(new Tooltip("Sender stoppen"));
                     btnStop.setOnAction((ActionEvent event) -> {
                         StartFactory.stopStation();
@@ -270,7 +270,7 @@ public class TableStationFactory {
                     } else {
                         btnStop.setMaxHeight(Table.ROW_HEIGHT_MAX);
                         btnStop.setMinHeight(Table.ROW_HEIGHT_MAX);
-                        btnStop.setGraphic(PIconFactory.PICON.TABLE_DOWNLOAD_DEL_BIG.getFontIcon());
+                        btnStop.setGraphic(P2IconFactory.P2ICON.BTN_BOOKMARK_DEL.getFontIcon());
                     }
 
                     hbox.getChildren().add(btnStop);
@@ -280,7 +280,7 @@ public class TableStationFactory {
                     final Button btnPlay = new Button("");
                     btnPlay.getStyleClass().addAll("pFuncBtn", "btnTable");
                     btnPlay.setTooltip(new Tooltip("Sender abspielen"));
-                    btnPlay.setGraphic(PIconFactory.PICON.TABLE_FILM_PLAY.getFontIcon());
+                    btnPlay.setGraphic(P2IconFactory.P2ICON.BTN_PLAY.getFontIcon());
                     btnPlay.setOnAction((ActionEvent event) -> {
                         StartFactory.startStation(stationData);
                         getTableView().getSelectionModel().clearSelection();
@@ -293,7 +293,7 @@ public class TableStationFactory {
                     } else {
                         btnPlay.setMaxHeight(Table.ROW_HEIGHT_MAX);
                         btnPlay.setMinHeight(Table.ROW_HEIGHT_MAX);
-                        btnPlay.setGraphic(PIconFactory.PICON.TABLE_FILM_PLAY_BIG.getFontIcon());
+                        btnPlay.setGraphic(P2IconFactory.P2ICON.BTN_PLAY.getFontIcon());
                     }
 
                     hbox.getChildren().add(btnPlay);
@@ -305,8 +305,8 @@ public class TableStationFactory {
                         tableEnum.equals(Table.TABLE_ENUM.HISTORY) ||
                         tableEnum.equals(Table.TABLE_ENUM.OWN_AUTOSTART)) {
 
-                    FontIcon fontIconSave = PIconFactory.PICON.TABLE_FILM_SAVE.getFontIcon();
-                    FontIcon fontIconDel = PIconFactory.PICON.TABLE_ABO_DEL.getFontIcon();
+                    FontIcon fontIconSave = P2IconFactory.P2ICON.BTN_RECORD_16.getFontIcon();
+                    FontIcon fontIconDel = P2IconFactory.P2ICON.BTN_CLEAR.getFontIcon();
                     final Button btnStop;
                     btnStop = new Button("");
                     btnStop.getStyleClass().addAll("pFuncBtn", "btnTable");
@@ -359,9 +359,9 @@ public class TableStationFactory {
                     btnBookmark = new Button("");
                     btnBookmark.getStyleClass().addAll("pFuncBtn", "btnTable");
                     if (stationData.isBookmark()) {
-                        btnBookmark.setGraphic(PIconFactory.PICON.TABLE_BOOKMARK_DEL.getFontIcon());
+                        btnBookmark.setGraphic(P2IconFactory.P2ICON.BTN_BOOKMARK_DEL.getFontIcon());
                     } else {
-                        btnBookmark.setGraphic(PIconFactory.PICON.TABLE_BOOKMARK_ADD.getFontIcon());
+                        btnBookmark.setGraphic(P2IconFactory.P2ICON.BTN_BOOKMARK_ADD.getFontIcon());
                     }
                     btnBookmark.setOnAction(e -> {
                         getTableView().getSelectionModel().clearSelection();

@@ -17,6 +17,7 @@
 package de.p2tools.p2radio.gui;
 
 import de.p2tools.p2lib.guitools.P2GuiTools;
+import de.p2tools.p2lib.ikonli.P2IconFactory;
 import de.p2tools.p2lib.tools.shortcut.P2ShortcutWorker;
 import de.p2tools.p2radio.controller.config.PShortCut;
 import de.p2tools.p2radio.controller.config.ProgConfig;
@@ -62,16 +63,16 @@ public class StationMenu {
 
         final ToolBarButton btPlay = new ToolBarButton(vBox,
                 "Markierten Sender abspielen", "Markierten Sender abspielen",
-                PIconFactory.PICON.TOOLBAR_BTN_PLAY.getFontIcon());
+                P2IconFactory.P2ICON.BTN_PLAY_25.getFontIcon());
         final ToolBarButton btStop = new ToolBarButton(vBox,
                 "Alle laufenden Sender stoppen", "Alle laufenden Sender stoppen",
-                PIconFactory.PICON.TOOLBAR_BTN_STOP.getFontIcon());
+                P2IconFactory.P2ICON.BTN_STOP_25.getFontIcon());
         final ToolBarButton btFavourite = new ToolBarButton(vBox,
                 "Markierte Sender als Favoriten speichern", "Markierte Sender als Favoriten speichern",
-                PIconFactory.PICON.TOOLBAR_BTN_RECORDE.getFontIcon());
+                P2IconFactory.P2ICON.BTN_RECORD_25.getFontIcon());
         final ToolBarButton btRandom = new ToolBarButton(vBox,
                 "Einen Sender per Zufall starten", "Einen Sender per Zufall starten",
-                PIconFactory.PICON.TOOLBAR_BTN_RANDOM.getFontIcon());
+                P2IconFactory.P2ICON.BTN_RANDOM_25.getFontIcon());
 
         vBoxSpace = new VBox();
         vBoxSpace.setMaxHeight(10);
@@ -83,7 +84,7 @@ public class StationMenu {
                 PIconFactory.PICON.TOOLBAR_BTN_SELECT.getFontIcon());
         final ToolBarButton btInfo = new ToolBarButton(vBox,
                 "Senderinfo-Dialog anzeigen", "Senderinfo-Dialog anzeigen",
-                PIconFactory.PICON.TOOLBAR_BTN_INFO.getFontIcon());
+                P2IconFactory.P2ICON.BTN_INFO_25.getFontIcon());
 
         btPlay.setOnAction(a -> progData.stationGuiPack.getStationGuiController().playStation());
         btStop.setOnAction(a -> StartFactory.stopStation());
@@ -100,16 +101,16 @@ public class StationMenu {
 
         final ToolBarButton btBookmark = new ToolBarButton(vBox,
                 "Bookmarks anlegen", "Bookmarks für die markierten Filme anlegen",
-                PIconFactory.PICON.TOOLBAR_BTN_BOOKMARK_ADD.getFontIcon());
+                P2IconFactory.P2ICON.BTN_BOOKMARK_ADD_25.getFontIcon());
         final ToolBarButton btDelBookmark = new ToolBarButton(vBox,
                 "Bookmarks löschen", "Bookmarks für die markierten Filme löschen",
-                PIconFactory.PICON.TOOLBAR_BTN_BOOKMARK_DEL.getFontIcon());
+                P2IconFactory.P2ICON.BTN_BOOKMARK_DEL_25.getFontIcon());
         final ToolBarButton btDelAllBookmark = new ToolBarButton(vBox,
                 "Alle Bookmarks löschen", "Alle angelegten Bookmarks löschen",
-                PIconFactory.PICON.TOOLBAR_BTN_BOOKMARK_DAL_ALL.getFontIcon());
+                P2IconFactory.P2ICON.BTN_BOOKMARK_DAL_ALL_25.getFontIcon());
         final ToolBarButton btFilterBookmark = new ToolBarButton(vBox,
                 "Bookmarks anzeigen", FILM_FILTER_BOOKMARK_TEXT,
-                PIconFactory.PICON.TOOLBAR_BTN_BOOKMARK_SHOW.getFontIcon());
+                P2IconFactory.P2ICON.BTN_BOOKMARK_SHOW_25.getFontIcon());
 
         btBookmark.setOnAction(a -> {
             BookmarkFactory.addBookmarkList(progData.stationGuiPack.getStationGuiController().getSelList());
@@ -154,7 +155,7 @@ public class StationMenu {
     private void initStationMenu() {
         final MenuButton mb = new MenuButton("");
         mb.setTooltip(new Tooltip("Sendermenü anzeigen"));
-        mb.setGraphic(PIconFactory.PICON.TAB_MENU.getFontIcon());
+        mb.setGraphic(P2IconFactory.P2ICON.TAB_MENU.getFontIcon());
         mb.getStyleClass().addAll("pFuncBtn", "btnProgMenu", "btnProgMenuSmall");
 
         final boolean moreSets = progData.setDataList.size() > 1;

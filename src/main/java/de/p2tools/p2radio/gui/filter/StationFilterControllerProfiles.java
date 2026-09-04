@@ -20,13 +20,13 @@ import de.p2tools.p2lib.P2LibConst;
 import de.p2tools.p2lib.alert.P2Alert;
 import de.p2tools.p2lib.guitools.P2Button;
 import de.p2tools.p2lib.guitools.P2GuiTools;
+import de.p2tools.p2lib.ikonli.P2IconFactory;
 import de.p2tools.p2radio.controller.config.ProgConfig;
 import de.p2tools.p2radio.controller.config.ProgData;
-import de.p2tools.p2radio.controller.picon.PIconFactory;
-import de.p2tools.p2radio.gui.tools.HelpText;
 import de.p2tools.p2radio.controller.filter.storedfilter.InitStoredFilter;
 import de.p2tools.p2radio.controller.filter.storedfilter.SelectedFilter;
 import de.p2tools.p2radio.controller.filter.storedfilter.SelectedFilterFactory;
+import de.p2tools.p2radio.gui.tools.HelpText;
 import javafx.beans.binding.Bindings;
 import javafx.beans.property.IntegerProperty;
 import javafx.geometry.Insets;
@@ -76,7 +76,7 @@ public class StationFilterControllerProfiles extends VBox {
     private void initButton() {
         btnLoadFilter.setOnAction(a -> loadFilter());
         btnLoadFilter.disableProperty().bind(cboFilterProfiles.getSelectionModel().selectedItemProperty().isNull());
-        btnLoadFilter.setGraphic(PIconFactory.PICON.OWN_FILTER_LOAD.getFontIcon());
+        btnLoadFilter.setGraphic(P2IconFactory.P2ICON.OWN_FILTER_LOAD.getFontIcon());
         btnLoadFilter.setText("");
         btnLoadFilter.setTooltip(new Tooltip("Filterprofil wieder laden"));
 
@@ -87,12 +87,12 @@ public class StationFilterControllerProfiles extends VBox {
                 saveFilter();
             }
         });
-        btnSaveFilter.setGraphic(PIconFactory.PICON.OWN_FILTER_SAVE.getFontIcon());
+        btnSaveFilter.setGraphic(P2IconFactory.P2ICON.OWN_FILTER_SAVE.getFontIcon());
         btnSaveFilter.setText("");
         btnSaveFilter.setTooltip(new Tooltip("Aktuelle Filtereinstellung als Filterprofil speichern"));
 
         btnNewFilter.setOnAction(a -> newFilter());
-        btnNewFilter.setGraphic(PIconFactory.PICON.OWN_FILTER_NEW.getFontIcon());
+        btnNewFilter.setGraphic(P2IconFactory.P2ICON.OWN_FILTER_NEW.getFontIcon());
         btnNewFilter.setText("");
         btnNewFilter.setTooltip(new Tooltip("Aktuelle Filtereinstellung als neues Filterprofil anlegen"));
     }
@@ -143,7 +143,7 @@ public class StationFilterControllerProfiles extends VBox {
         final MenuItem miReset = new MenuItem("alle Filterprofile wieder herstellen");
         miReset.setOnAction(e -> resetFilter());
 
-        mbFilterTools.setGraphic(PIconFactory.PICON.TAB_MENU.getFontIcon());
+        mbFilterTools.setGraphic(P2IconFactory.P2ICON.TAB_MENU.getFontIcon());
         mbFilterTools.getItems().addAll(miLoad, miRename, miDel, miDelAll, miSave, miNew, /*miAbo,*/ new SeparatorMenuItem(), miReset);
         mbFilterTools.setTooltip(new Tooltip("Gespeicherte Filterprofile bearbeiten"));
 

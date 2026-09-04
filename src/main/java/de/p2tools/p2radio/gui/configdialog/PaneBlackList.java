@@ -21,15 +21,15 @@ import de.p2tools.p2lib.alert.P2Alert;
 import de.p2tools.p2lib.guitools.P2Button;
 import de.p2tools.p2lib.guitools.grid.P2GridConstraints;
 import de.p2tools.p2lib.guitools.ptoggleswitch.P2ToggleSwitch;
+import de.p2tools.p2lib.ikonli.P2IconFactory;
 import de.p2tools.p2lib.p2event.P2Event;
 import de.p2tools.p2lib.p2event.P2Listener;
 import de.p2tools.p2radio.controller.config.PEvents;
 import de.p2tools.p2radio.controller.config.ProgConfig;
 import de.p2tools.p2radio.controller.config.ProgData;
 import de.p2tools.p2radio.controller.data.BlackData;
-import de.p2tools.p2radio.controller.picon.PIconFactory;
-import de.p2tools.p2radio.gui.tools.HelpText;
 import de.p2tools.p2radio.controller.filter.stationlistfilter.BlackFilterCountHitsFactory;
+import de.p2tools.p2radio.gui.tools.HelpText;
 import javafx.application.Platform;
 import javafx.beans.property.BooleanProperty;
 import javafx.collections.ObservableList;
@@ -146,7 +146,7 @@ public class PaneBlackList {
                 Platform.runLater(this::setActBlackData));
 
         Button btnDel = new Button("");
-        btnDel.setGraphic(PIconFactory.PICON.TABLE_ABO_DEL.getFontIcon());
+        btnDel.setGraphic(P2IconFactory.P2ICON.BTN_CLEAR.getFontIcon());
         btnDel.setOnAction(event -> {
             blackChanged.set(true);
             final ObservableList<BlackData> selected = tableView.getSelectionModel().getSelectedItems();
@@ -160,7 +160,7 @@ public class PaneBlackList {
         });
 
         Button btnNew = new Button("");
-        btnNew.setGraphic(PIconFactory.PICON.TABLE_BOOKMARK_ADD.getFontIcon());
+        btnNew.setGraphic(P2IconFactory.P2ICON.BTN_BOOKMARK_ADD.getFontIcon());
         btnNew.setOnAction(event -> {
             blackChanged.set(true);
             BlackData blackData = new BlackData();

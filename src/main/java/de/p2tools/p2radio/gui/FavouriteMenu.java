@@ -16,6 +16,7 @@
 
 package de.p2tools.p2radio.gui;
 
+import de.p2tools.p2lib.ikonli.P2IconFactory;
 import de.p2tools.p2lib.tools.shortcut.P2ShortcutWorker;
 import de.p2tools.p2radio.controller.config.PShortCut;
 import de.p2tools.p2radio.controller.config.ProgConfig;
@@ -54,31 +55,31 @@ public class FavouriteMenu {
 
         final ToolBarButton btStart = new ToolBarButton(vBox,
                 "Markierten Sender abspielen", "Markierten Sender abspielen",
-                PIconFactory.PICON.TOOLBAR_BTN_PLAY.getFontIcon());
+                P2IconFactory.P2ICON.BTN_PLAY_25.getFontIcon());
         final ToolBarButton btStop = new ToolBarButton(vBox,
                 "Alle laufenden Sender stoppen", "Alle laufenden Sender stoppen",
-                PIconFactory.PICON.TOOLBAR_BTN_STOP.getFontIcon());
+                P2IconFactory.P2ICON.BTN_STOP_25.getFontIcon());
         final ToolBarButton btNew = new ToolBarButton(vBox,
                 "Eigenen Sender als Favoriten anlegen", "Eigenen Sender als Favoriten anlegen",
-                PIconFactory.PICON.TOOLBAR_BTN_ABO_ADD.getFontIcon());
+                P2IconFactory.P2ICON.BTN_BOOKMARK_ADD_25.getFontIcon());
         final ToolBarButton btDel = new ToolBarButton(vBox,
                 "Markierte Favoriten löschen", "Markierte Favoriten löschen",
-                PIconFactory.PICON.TOOLBAR_BTN_ABO_DEL.getFontIcon());
+                P2IconFactory.P2ICON.BTN_CLEAR_25.getFontIcon());
         final ToolBarButton btChange = new ToolBarButton(vBox,
                 "Markierte Favoriten ändern", "Markierte Favoriten ändern",
-                PIconFactory.PICON.TOOLBAR_BTN_ABO_CONFIG.getFontIcon());
+                P2IconFactory.P2ICON.BTN_EDIT_25.getFontIcon());
 
         vBoxSpace = new VBox();
         vBoxSpace.setMaxHeight(10);
         vBoxSpace.setMinHeight(10);
         vBox.getChildren().add(vBoxSpace);
-        
+
         final ToolBarButton btSelect = new ToolBarButton(vBox,
                 "Laufenden Sender auswählen", "Den laufenden Sender in der Tabelle auswählen",
                 PIconFactory.PICON.TOOLBAR_BTN_SELECT.getFontIcon());
         final ToolBarButton btInfo = new ToolBarButton(vBox,
                 "Senderinfo-Dialog anzeigen", "Senderinfo-Dialog anzeigen",
-                PIconFactory.PICON.TOOLBAR_BTN_INFO.getFontIcon());
+                P2IconFactory.P2ICON.BTN_INFO_25.getFontIcon());
 
         btStart.setOnAction(a -> progData.favouriteGuiPack.getFavouriteGuiController().playStation());
         btStop.setOnAction(a -> StartFactory.stopStation());
@@ -92,7 +93,7 @@ public class FavouriteMenu {
     private void initMenu() {
         final MenuButton mb = new MenuButton("");
         mb.setTooltip(new Tooltip("Favoriten-Menü anzeigen"));
-        mb.setGraphic(PIconFactory.PICON.TAB_MENU.getFontIcon());
+        mb.setGraphic(P2IconFactory.P2ICON.TAB_MENU.getFontIcon());
         mb.getStyleClass().addAll("pFuncBtn", "btnProgMenu", "btnProgMenuSmall");
 
         final boolean moreSets = progData.setDataList.size() > 1;
