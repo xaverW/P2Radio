@@ -61,7 +61,7 @@ public class FavouriteMenu {
                 P2IconFactory.P2ICON.BTN_STOP_25.getFontIcon());
         final ToolBarButton btNew = new ToolBarButton(vBox,
                 "Eigenen Sender als Favoriten anlegen", "Eigenen Sender als Favoriten anlegen",
-                P2IconFactory.P2ICON.BTN_BOOKMARK_ADD_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_GRADE_25.getFontIcon());
         final ToolBarButton btDel = new ToolBarButton(vBox,
                 "Markierte Favoriten löschen", "Markierte Favoriten löschen",
                 P2IconFactory.P2ICON.BTN_CLEAR_25.getFontIcon());

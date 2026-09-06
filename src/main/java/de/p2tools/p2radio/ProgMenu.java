@@ -17,7 +17,7 @@ package de.p2tools.p2radio;/*
 
 import de.p2tools.p2lib.guitools.P2Open;
 import de.p2tools.p2lib.ikonli.P2IconFactory;
-import de.p2tools.p2lib.ikonli.PIconShow;
+import de.p2tools.p2lib.ikonli.P2IconShow;
 import de.p2tools.p2lib.tools.log.P2Logger;
 import de.p2tools.p2lib.tools.shortcut.P2ShortcutWorker;
 import de.p2tools.p2radio.controller.ProgQuitFactory;
@@ -110,7 +110,7 @@ public class ProgMenu extends MenuButton {
 
         if (ProgData.debug) {
             final MenuItem miIcon = new MenuItem("Icon");
-            miIcon.setOnAction(e -> new PIconShow(Arrays.asList(PIconFactory.PICON.values())));
+            miIcon.setOnAction(e -> new P2IconShow(Arrays.asList(PIconFactory.PICON.values())));
 
             final MenuItem miSearchAllUpdate = new MenuItem("Alle Programm-Downloads anzeigen");
             miSearchAllUpdate.setOnAction(a -> new SearchProgramUpdate(progData)

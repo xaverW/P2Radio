@@ -65,7 +65,7 @@ public class SmallRadioGuiTop extends HBox {
             ProgQuitFactory.quit();
         });
         btnQuitt.setMaxWidth(Double.MAX_VALUE);
-        btnQuitt.setGraphic(P2IconFactory.P2ICON.BTN_QUIT.getFontIcon());
+        btnQuitt.setGraphic(P2IconFactory.P2ICON.BTN_QUIT_GUI_25.getFontIcon());
 
         btnRadio.setTooltip(new Tooltip("große Programmoberfläche anzeigen"));
         btnRadio.getStyleClass().add("changeGuiBtn");

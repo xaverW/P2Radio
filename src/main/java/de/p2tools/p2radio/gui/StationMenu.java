@@ -69,7 +69,7 @@ public class StationMenu {
                 P2IconFactory.P2ICON.BTN_STOP_25.getFontIcon());
         final ToolBarButton btFavourite = new ToolBarButton(vBox,
                 "Markierte Sender als Favoriten speichern", "Markierte Sender als Favoriten speichern",
-                P2IconFactory.P2ICON.BTN_RECORD_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_GRADE_25.getFontIcon());
         final ToolBarButton btRandom = new ToolBarButton(vBox,
                 "Einen Sender per Zufall starten", "Einen Sender per Zufall starten",
                 P2IconFactory.P2ICON.BTN_RANDOM_25.getFontIcon());

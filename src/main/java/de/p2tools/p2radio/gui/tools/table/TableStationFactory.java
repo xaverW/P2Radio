@@ -307,50 +307,60 @@ public class TableStationFactory {
 
                     FontIcon fontIconSave = P2IconFactory.P2ICON.BTN_RECORD_16.getFontIcon();
                     FontIcon fontIconDel = P2IconFactory.P2ICON.BTN_CLEAR.getFontIcon();
-                    final Button btnStop;
-                    btnStop = new Button("");
-                    btnStop.getStyleClass().addAll("pFuncBtn", "btnTable");
+                    FontIcon fontIconGrade = P2IconFactory.P2ICON.BTN_GRADE.getFontIcon();
+                    FontIcon fontIconGradeOff = P2IconFactory.P2ICON.BTN_GRADE_OFF.getFontIcon();
+                    final Button btnFavorite;
+                    btnFavorite = new Button("");
+                    btnFavorite.getStyleClass().addAll("pFuncBtn", "btnTable");
 
                     if (tableEnum.equals(Table.TABLE_ENUM.STATION)) {
-                        btnStop.setTooltip(new Tooltip("Sender als Favoriten sichern"));
-                        btnStop.setGraphic(fontIconSave);
-                        btnStop.setOnAction(event -> {
-                            FavouriteFactory.favouriteStation(stationData);
-                        });
+                        if (stationData.isFavourite()) {
+                            btnFavorite.setTooltip(new Tooltip("Sender aus Favoriten löschen"));
+                            btnFavorite.setGraphic(fontIconGradeOff);
+                            btnFavorite.setOnAction(event -> {
+                                FavouriteFactory.deleteFavourite(stationData);
+                            });
+                        } else {
+                            btnFavorite.setTooltip(new Tooltip("Sender als Favoriten sichern"));
+                            btnFavorite.setGraphic(fontIconGrade);
+                            btnFavorite.setOnAction(event -> {
+                                FavouriteFactory.favouriteStation(stationData);
+                            });
+                        }
 
                     } else if (tableEnum.equals(Table.TABLE_ENUM.FAVOURITE)) {
-                        btnStop.setTooltip(new Tooltip("Favoriten löschen"));
-                        btnStop.setGraphic(fontIconDel);
-                        btnStop.setOnAction(event -> {
+                        btnFavorite.setTooltip(new Tooltip("Favoriten löschen"));
+                        btnFavorite.setGraphic(fontIconGradeOff);
+                        btnFavorite.setOnAction(event -> {
                             FavouriteFactory.deleteFavourite(stationData);
                         });
 
                     } else if (tableEnum.equals(Table.TABLE_ENUM.HISTORY)) {
-                        btnStop.setTooltip(new Tooltip("Sender aus History löschen"));
-                        btnStop.setGraphic(fontIconDel);
-                        btnStop.setOnAction(event -> {
+                        btnFavorite.setTooltip(new Tooltip("Sender aus History löschen"));
+                        btnFavorite.setGraphic(fontIconDel);
+                        btnFavorite.setOnAction(event -> {
                             HistoryFactory.deleteHistory(stationData);
                         });
 
                     } else if (tableEnum.equals(Table.TABLE_ENUM.OWN_AUTOSTART)) {
-                        btnStop.setTooltip(new Tooltip("Sender aus der Autostart-Liste löschen"));
-                        btnStop.setGraphic(fontIconDel);
-                        btnStop.setOnAction(event -> {
+                        btnFavorite.setTooltip(new Tooltip("Sender aus der Autostart-Liste löschen"));
+                        btnFavorite.setGraphic(fontIconDel);
+                        btnFavorite.setOnAction(event -> {
                             ProgData.getInstance().ownAutoStartList.remove(stationData);
                         });
                     }
 
                     if (ProgConfig.SYSTEM_SMALL_ROW_TABLE.get()) {
-                        btnStop.setMaxHeight(Table.ROW_HEIGHT_MIN);
-                        btnStop.setMinHeight(Table.ROW_HEIGHT_MIN);
+                        btnFavorite.setMaxHeight(Table.ROW_HEIGHT_MIN);
+                        btnFavorite.setMinHeight(Table.ROW_HEIGHT_MIN);
                     } else {
-                        btnStop.setMaxHeight(Table.ROW_HEIGHT_MAX);
-                        btnStop.setMinHeight(Table.ROW_HEIGHT_MAX);
+                        btnFavorite.setMaxHeight(Table.ROW_HEIGHT_MAX);
+                        btnFavorite.setMinHeight(Table.ROW_HEIGHT_MAX);
                         fontIconSave.setIconSize(22);
                         fontIconDel.setIconSize(22);
                     }
 
-                    hbox.getChildren().add(btnStop);
+                    hbox.getChildren().add(btnFavorite);
                 }
 
 
