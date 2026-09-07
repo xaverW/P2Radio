@@ -101,7 +101,7 @@ public class ProgMenu extends MenuButton {
 
         setTooltip(new Tooltip("Programmeinstellungen anzeigen"));
         getStyleClass().addAll("pFuncBtn", "btnProgMenu");
-        FontIcon node = P2IconFactory.P2ICON.PROG_MENU.getFontIcon();
+        FontIcon node = P2IconFactory.P2ICON.P2_PROG_MENU.getFontIcon();
         node.setScaleX(1.5);
         setGraphic(node);
         getItems().addAll(miConfig, new SeparatorMenuItem(),

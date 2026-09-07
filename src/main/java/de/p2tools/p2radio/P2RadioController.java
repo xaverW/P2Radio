@@ -40,7 +40,7 @@ import javafx.scene.layout.*;
 public class P2RadioController extends StackPane {
 
     private final ProgData progData;
-    private final Button btnSmallRadio = P2Button.getButton(P2IconFactory.P2ICON.SMALL_GUI_ICON_30.getFontIcon(), "Kleine Senderübersicht anzeigen");
+    private final Button btnSmallRadio = P2Button.getButton(P2IconFactory.P2ICON.P2_SMALL_GUI_ICON_30.getFontIcon(), "Kleine Senderübersicht anzeigen");
     private final Button btnStation = new Button("Sender");
     private final Button btnFavourite = new Button("Favoriten");
     private final Button btnHistory = new Button("History");

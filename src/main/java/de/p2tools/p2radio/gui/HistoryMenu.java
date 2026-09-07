@@ -59,13 +59,13 @@ public class HistoryMenu {
 
         final ToolBarButton btStart = new ToolBarButton(vBox,
                 "markierten Sender abspielen", "markierten Sender abspielen",
-                P2IconFactory.P2ICON.BTN_PLAY_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_PLAY_B.getFontIcon());
         final ToolBarButton btStop = new ToolBarButton(vBox,
                 "alle laufenden Sender stoppen", "alle laufenden Sender stoppen",
-                P2IconFactory.P2ICON.BTN_STOP_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_STOP_B.getFontIcon());
         final ToolBarButton btDel = new ToolBarButton(vBox,
                 "markierte Sender aus der History löschen", "markierte Sender aus der History löschen",
-                P2IconFactory.P2ICON.BTN_CLEAR_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_CLEAR_B.getFontIcon());
 
         vBoxSpace = new VBox();
         vBoxSpace.setMaxHeight(10);
@@ -77,7 +77,7 @@ public class HistoryMenu {
                 PIconFactory.PICON.TOOLBAR_BTN_SELECT.getFontIcon());
         final ToolBarButton btInfo = new ToolBarButton(vBox,
                 "Senderinfo-Dialog anzeigen", "Senderinfo-Dialog anzeigen",
-                P2IconFactory.P2ICON.BTN_INFO_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_INFO_B.getFontIcon());
 
         btStart.setOnAction(a -> progData.historyGuiPack.getHistoryGuiController().playStation());
         btStop.setOnAction(a -> StartFactory.stopStation());
@@ -89,7 +89,7 @@ public class HistoryMenu {
     private void initMenu() {
         final MenuButton mb = new MenuButton("");
         mb.setTooltip(new Tooltip("History-Menü anzeigen"));
-        mb.setGraphic(P2IconFactory.P2ICON.TAB_MENU.getFontIcon());
+        mb.setGraphic(P2IconFactory.P2ICON.P2_TAB_MENU.getFontIcon());
         mb.getStyleClass().addAll("pFuncBtn", "btnProgMenu", "btnProgMenuSmall");
 
         final boolean moreSets = progData.setDataList.size() > 1;

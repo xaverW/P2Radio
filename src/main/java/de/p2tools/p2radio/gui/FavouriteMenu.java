@@ -55,19 +55,19 @@ public class FavouriteMenu {
 
         final ToolBarButton btStart = new ToolBarButton(vBox,
                 "Markierten Sender abspielen", "Markierten Sender abspielen",
-                P2IconFactory.P2ICON.BTN_PLAY_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_PLAY_B.getFontIcon());
         final ToolBarButton btStop = new ToolBarButton(vBox,
                 "Alle laufenden Sender stoppen", "Alle laufenden Sender stoppen",
-                P2IconFactory.P2ICON.BTN_STOP_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_STOP_B.getFontIcon());
         final ToolBarButton btNew = new ToolBarButton(vBox,
                 "Eigenen Sender als Favoriten anlegen", "Eigenen Sender als Favoriten anlegen",
-                P2IconFactory.P2ICON.BTN_GRADE_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_GRADE_B.getFontIcon());
         final ToolBarButton btDel = new ToolBarButton(vBox,
                 "Markierte Favoriten löschen", "Markierte Favoriten löschen",
-                P2IconFactory.P2ICON.BTN_CLEAR_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_CLEAR_B.getFontIcon());
         final ToolBarButton btChange = new ToolBarButton(vBox,
                 "Markierte Favoriten ändern", "Markierte Favoriten ändern",
-                P2IconFactory.P2ICON.BTN_EDIT_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_EDIT_B.getFontIcon());
 
         vBoxSpace = new VBox();
         vBoxSpace.setMaxHeight(10);
@@ -79,7 +79,7 @@ public class FavouriteMenu {
                 PIconFactory.PICON.TOOLBAR_BTN_SELECT.getFontIcon());
         final ToolBarButton btInfo = new ToolBarButton(vBox,
                 "Senderinfo-Dialog anzeigen", "Senderinfo-Dialog anzeigen",
-                P2IconFactory.P2ICON.BTN_INFO_25.getFontIcon());
+                P2IconFactory.P2ICON.BTN_INFO_B.getFontIcon());
 
         btStart.setOnAction(a -> progData.favouriteGuiPack.getFavouriteGuiController().playStation());
         btStop.setOnAction(a -> StartFactory.stopStation());
@@ -93,7 +93,7 @@ public class FavouriteMenu {
     private void initMenu() {
         final MenuButton mb = new MenuButton("");
         mb.setTooltip(new Tooltip("Favoriten-Menü anzeigen"));
-        mb.setGraphic(P2IconFactory.P2ICON.TAB_MENU.getFontIcon());
+        mb.setGraphic(P2IconFactory.P2ICON.P2_TAB_MENU.getFontIcon());
         mb.getStyleClass().addAll("pFuncBtn", "btnProgMenu", "btnProgMenuSmall");
 
         final boolean moreSets = progData.setDataList.size() > 1;

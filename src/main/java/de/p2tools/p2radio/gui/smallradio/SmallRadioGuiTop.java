@@ -61,17 +61,15 @@ public class SmallRadioGuiTop extends HBox {
 
         btnQuitt.setTooltip(new Tooltip("Programm beenden"));
         btnQuitt.getStyleClass().add("switchOffBtn");
-        btnQuitt.setOnAction(e -> {
-            ProgQuitFactory.quit();
-        });
+        btnQuitt.setOnAction(e -> ProgQuitFactory.quit());
         btnQuitt.setMaxWidth(Double.MAX_VALUE);
-        btnQuitt.setGraphic(P2IconFactory.P2ICON.BTN_QUIT_GUI_25.getFontIcon());
+        btnQuitt.setGraphic(P2IconFactory.P2ICON.BTN_QUIT_GUI_B.getFontIcon());
 
         btnRadio.setTooltip(new Tooltip("große Programmoberfläche anzeigen"));
         btnRadio.getStyleClass().add("changeGuiBtn");
         btnRadio.setOnAction(e -> smallRadioGuiController.hide());
         btnRadio.setMaxWidth(Double.MAX_VALUE);
-        btnRadio.setGraphic(P2IconFactory.P2ICON.SMALL_GUI_ICON_25.getFontIcon());
+        btnRadio.setGraphic(P2IconFactory.P2ICON.P2_SMALL_GUI_ICON_25.getFontIcon());
 
         btnClearFilter.setTooltip(new Tooltip("Filter löschen"));
         btnClearFilter.setGraphic(P2IconFactory.P2ICON.BTN_CLEAR_FILTER.getFontIcon());
