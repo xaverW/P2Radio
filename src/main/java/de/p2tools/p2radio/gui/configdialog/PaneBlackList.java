@@ -160,7 +160,7 @@ public class PaneBlackList {
         });
 
         Button btnNew = new Button("");
-        btnNew.setGraphic(P2IconFactory.P2ICON.P2_BOOKMARK_ADD.getFontIcon());
+        btnNew.setGraphic(P2IconFactory.P2ICON.P2_BTN_BOOKMARK_ADD.getFontIcon());
         btnNew.setOnAction(event -> {
             blackChanged.set(true);
             BlackData blackData = new BlackData();

@@ -113,7 +113,7 @@ public class PaneAutoStart {
 
         final Button btnPlay = new Button("");
         btnPlay.setTooltip(new Tooltip("Sender abspielen"));
-        btnPlay.setGraphic(P2IconFactory.P2ICON.BTN_PLAY.getFontIcon());
+        btnPlay.setGraphic(P2IconFactory.P2ICON.P2_BTN_PLAY.getFontIcon());
         btnPlay.setOnAction((ActionEvent event) -> {
             P2RadioFactory.loadAutoStart();
         });
@@ -122,7 +122,7 @@ public class PaneAutoStart {
         final Button btnStop;
         btnStop = new Button("");
         btnStop.setTooltip(new Tooltip("Sender stoppen"));
-        btnStop.setGraphic(P2IconFactory.P2ICON.BTN_STOP.getFontIcon());
+        btnStop.setGraphic(P2IconFactory.P2ICON.P2_BTN_STOP.getFontIcon());
         btnStop.setOnAction((ActionEvent event) -> {
             StartFactory.stopStation();
         });

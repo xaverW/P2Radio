@@ -49,19 +49,19 @@ public class StationFilterControllerClearFilter extends VBox {
     }
 
     private void addButton() {
-        btnGoBack.setGraphic(P2IconFactory.P2ICON.BTN_BACKWARD.getFontIcon());
+        btnGoBack.setGraphic(P2IconFactory.P2ICON.BTN_ARROW_BACKWARD.getFontIcon());
         btnGoBack.setOnAction(a -> progData.storedFilters.getStoredFiltersForwardBackward().goBackward());
         btnGoBack.disableProperty().bind(progData.storedFilters.getStoredFiltersForwardBackward().backwardProperty().not());
         btnGoBack.setTooltip(new Tooltip("letzte Filtereinstellung wieder herstellen"));
 
-        btnGoForward.setGraphic(P2IconFactory.P2ICON.BTN_FORWARD.getFontIcon());
+        btnGoForward.setGraphic(P2IconFactory.P2ICON.BTN_ARROW_FORWARD.getFontIcon());
         btnGoForward.setOnAction(a -> progData.storedFilters.getStoredFiltersForwardBackward().goForward());
         btnGoForward.disableProperty().bind(progData.storedFilters.getStoredFiltersForwardBackward().forwardProperty().not());
         btnGoForward.setTooltip(new Tooltip("letzte Filtereinstellung wieder herstellen"));
 
         btnClearFilter.setOnAction(a -> clearFilter());
 
-        btnEditFilter.setGraphic(P2IconFactory.P2ICON.BTN_EDIT.getFontIcon());
+        btnEditFilter.setGraphic(P2IconFactory.P2ICON.P2_BTN_EDIT.getFontIcon());
         btnEditFilter.setOnAction(a -> editFilter());
         btnEditFilter.setTooltip(new Tooltip("Filter ein/ausschalten"));
 

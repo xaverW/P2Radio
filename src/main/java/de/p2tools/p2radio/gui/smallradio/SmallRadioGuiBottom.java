@@ -105,19 +105,19 @@ public class SmallRadioGuiBottom extends HBox {
 
     private void initStartButton() {
         btnRandom.setTooltip(new Tooltip("Einen Sender per Zufall starten"));
-        btnRandom.setGraphic(P2IconFactory.P2ICON.BTN_RANDOM.getFontIcon());
+        btnRandom.setGraphic(P2IconFactory.P2ICON.BTN_ROTATE_3D.getFontIcon());
         btnRandom.setOnAction(event -> {
             smallRadioGuiController.playRandomStation();
         });
 
         btnStart.setTooltip(new Tooltip("Sender abspielen"));
-        btnStart.setGraphic(P2IconFactory.P2ICON.BTN_PLAY.getFontIcon());
+        btnStart.setGraphic(P2IconFactory.P2ICON.P2_BTN_PLAY.getFontIcon());
         btnStart.setOnAction(event -> {
             smallRadioGuiController.playStation();
         });
 
         btnStop.setTooltip(new Tooltip("alle laufenden Sender stoppen"));
-        btnStop.setGraphic(P2IconFactory.P2ICON.BTN_STOP.getFontIcon());
+        btnStop.setGraphic(P2IconFactory.P2ICON.P2_BTN_STOP.getFontIcon());
         btnStop.setOnAction(event -> StartFactory.stopStation());
     }
 }

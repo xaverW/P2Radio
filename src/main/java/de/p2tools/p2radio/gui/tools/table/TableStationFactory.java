@@ -152,7 +152,7 @@ public class TableStationFactory {
                     for (int i = 0; i < FavouriteConstants.MAX_FAVOURITE_GRADE; ++i) {
                         if (item.longValue() > i) {
                             Label l = new Label();
-                            l.setGraphic(P2IconFactory.P2ICON.BTN_GRADE.getFontIcon());
+                            l.setGraphic(P2IconFactory.P2ICON.P2_BTN_GRADE.getFontIcon());
                             hBox.getChildren().add(l);
                         }
                     }
@@ -256,7 +256,7 @@ public class TableStationFactory {
                     //stoppen
                     final Button btnStop = new Button("");
                     btnStop.getStyleClass().addAll("pFuncBtn", "btnTable");
-                    btnStop.setGraphic(P2IconFactory.P2ICON.BTN_STOP.getFontIcon());
+                    btnStop.setGraphic(P2IconFactory.P2ICON.P2_BTN_STOP.getFontIcon());
                     btnStop.setTooltip(new Tooltip("Sender stoppen"));
                     btnStop.setOnAction((ActionEvent event) -> {
                         StartFactory.stopStation();
@@ -270,7 +270,7 @@ public class TableStationFactory {
                     } else {
                         btnStop.setMaxHeight(Table.ROW_HEIGHT_MAX);
                         btnStop.setMinHeight(Table.ROW_HEIGHT_MAX);
-                        btnStop.setGraphic(P2IconFactory.P2ICON.P2_BOOKMARK_DEL.getFontIcon());
+                        btnStop.setGraphic(P2IconFactory.P2ICON.P2_BTN_BOOKMARK_DEL.getFontIcon());
                     }
 
                     hbox.getChildren().add(btnStop);
@@ -280,7 +280,7 @@ public class TableStationFactory {
                     final Button btnPlay = new Button("");
                     btnPlay.getStyleClass().addAll("pFuncBtn", "btnTable");
                     btnPlay.setTooltip(new Tooltip("Sender abspielen"));
-                    btnPlay.setGraphic(P2IconFactory.P2ICON.BTN_PLAY.getFontIcon());
+                    btnPlay.setGraphic(P2IconFactory.P2ICON.P2_BTN_PLAY.getFontIcon());
                     btnPlay.setOnAction((ActionEvent event) -> {
                         StartFactory.startStation(stationData);
                         getTableView().getSelectionModel().clearSelection();
@@ -293,7 +293,7 @@ public class TableStationFactory {
                     } else {
                         btnPlay.setMaxHeight(Table.ROW_HEIGHT_MAX);
                         btnPlay.setMinHeight(Table.ROW_HEIGHT_MAX);
-                        btnPlay.setGraphic(P2IconFactory.P2ICON.BTN_PLAY.getFontIcon());
+                        btnPlay.setGraphic(P2IconFactory.P2ICON.P2_BTN_PLAY.getFontIcon());
                     }
 
                     hbox.getChildren().add(btnPlay);
@@ -305,10 +305,10 @@ public class TableStationFactory {
                         tableEnum.equals(Table.TABLE_ENUM.HISTORY) ||
                         tableEnum.equals(Table.TABLE_ENUM.OWN_AUTOSTART)) {
 
-                    FontIcon fontIconSave = P2IconFactory.P2ICON.BTN_RECORD.getFontIcon();
+                    FontIcon fontIconSave = P2IconFactory.P2ICON.P2_BTN_RECORD.getFontIcon();
                     FontIcon fontIconDel = P2IconFactory.P2ICON.BTN_CLEAR.getFontIcon();
-                    FontIcon fontIconGrade = P2IconFactory.P2ICON.BTN_GRADE.getFontIcon();
-                    FontIcon fontIconGradeOff = P2IconFactory.P2ICON.BTN_GRADE_OFF.getFontIcon();
+                    FontIcon fontIconGrade = P2IconFactory.P2ICON.P2_BTN_GRADE.getFontIcon();
+                    FontIcon fontIconGradeOff = P2IconFactory.P2ICON.P2_BTN_GRADE_OFF.getFontIcon();
                     final Button btnFavorite;
                     btnFavorite = new Button("");
                     btnFavorite.getStyleClass().addAll("pFuncBtn", "btnTable");
@@ -369,9 +369,9 @@ public class TableStationFactory {
                     btnBookmark = new Button("");
                     btnBookmark.getStyleClass().addAll("pFuncBtn", "btnTable");
                     if (stationData.isBookmark()) {
-                        btnBookmark.setGraphic(P2IconFactory.P2ICON.P2_BOOKMARK_DEL.getFontIcon());
+                        btnBookmark.setGraphic(P2IconFactory.P2ICON.P2_BTN_BOOKMARK_DEL.getFontIcon());
                     } else {
-                        btnBookmark.setGraphic(P2IconFactory.P2ICON.P2_BOOKMARK_ADD.getFontIcon());
+                        btnBookmark.setGraphic(P2IconFactory.P2ICON.P2_BTN_BOOKMARK_ADD.getFontIcon());
                     }
                     btnBookmark.setOnAction(e -> {
                         getTableView().getSelectionModel().clearSelection();

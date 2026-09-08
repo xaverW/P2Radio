@@ -174,7 +174,7 @@ public class StationInfoDialogController extends P2DialogExtra {
         });
 
         btnStart.setTooltip(new Tooltip("Sender abspielen"));
-        btnStart.setGraphic(P2IconFactory.P2ICON.BTN_PLAY.getFontIcon());
+        btnStart.setGraphic(P2IconFactory.P2ICON.P2_BTN_PLAY.getFontIcon());
         btnStart.setOnAction(event -> {
             switch (ProgConfig.SYSTEM_LAST_TAB_STATION.get()) {
                 case 0:
@@ -190,7 +190,7 @@ public class StationInfoDialogController extends P2DialogExtra {
         });
 
         btnStop.setTooltip(new Tooltip("alle laufenden Sender stoppen"));
-        btnStop.setGraphic(P2IconFactory.P2ICON.BTN_STOP.getFontIcon());
+        btnStop.setGraphic(P2IconFactory.P2ICON.P2_BTN_STOP.getFontIcon());
         btnStop.setOnAction(event -> StartFactory.stopStation());
 
         initUrl();

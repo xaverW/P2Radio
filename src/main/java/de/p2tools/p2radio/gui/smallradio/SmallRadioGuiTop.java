@@ -63,16 +63,16 @@ public class SmallRadioGuiTop extends HBox {
         btnQuitt.getStyleClass().add("switchOffBtn");
         btnQuitt.setOnAction(e -> ProgQuitFactory.quit());
         btnQuitt.setMaxWidth(Double.MAX_VALUE);
-        btnQuitt.setGraphic(P2IconFactory.P2ICON.BTN_QUIT_GUI_B.getFontIcon());
+        btnQuitt.setGraphic(P2IconFactory.P2ICON.P2_BTN_QUIT_GUI_B.getFontIcon());
 
         btnRadio.setTooltip(new Tooltip("große Programmoberfläche anzeigen"));
         btnRadio.getStyleClass().add("changeGuiBtn");
         btnRadio.setOnAction(e -> smallRadioGuiController.hide());
         btnRadio.setMaxWidth(Double.MAX_VALUE);
-        btnRadio.setGraphic(P2IconFactory.P2ICON.P2_SMALL_GUI_ICON_25.getFontIcon());
+        btnRadio.setGraphic(P2IconFactory.P2ICON.P2__SMALL_GUI_ICON_25.getFontIcon());
 
         btnClearFilter.setTooltip(new Tooltip("Filter löschen"));
-        btnClearFilter.setGraphic(P2IconFactory.P2ICON.BTN_CLEAR_FILTER.getFontIcon());
+        btnClearFilter.setGraphic(P2IconFactory.P2ICON.P2_BTN_CLEAR_FILTER.getFontIcon());
         btnClearFilter.setOnAction(event -> {
             if (ProgConfig.SMALL_RADIO_SELECTED_LIST.getValueSafe().equals(FilterFactorySmallGui.LIST_STATION)) {
                 cboGenre.getSelectionModel().select(0);

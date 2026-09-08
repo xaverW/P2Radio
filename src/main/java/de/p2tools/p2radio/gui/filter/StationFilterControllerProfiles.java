@@ -76,7 +76,7 @@ public class StationFilterControllerProfiles extends VBox {
     private void initButton() {
         btnLoadFilter.setOnAction(a -> loadFilter());
         btnLoadFilter.disableProperty().bind(cboFilterProfiles.getSelectionModel().selectedItemProperty().isNull());
-        btnLoadFilter.setGraphic(P2IconFactory.P2ICON.P2_OWN_FILTER_LOAD.getFontIcon());
+        btnLoadFilter.setGraphic(P2IconFactory.P2ICON.P2_BTN_OWN_FILTER_LOAD.getFontIcon());
         btnLoadFilter.setText("");
         btnLoadFilter.setTooltip(new Tooltip("Filterprofil wieder laden"));
 
@@ -87,12 +87,12 @@ public class StationFilterControllerProfiles extends VBox {
                 saveFilter();
             }
         });
-        btnSaveFilter.setGraphic(P2IconFactory.P2ICON.P2_OWN_FILTER_SAVE.getFontIcon());
+        btnSaveFilter.setGraphic(P2IconFactory.P2ICON.P2_BTN_OWN_FILTER_SAVE.getFontIcon());
         btnSaveFilter.setText("");
         btnSaveFilter.setTooltip(new Tooltip("Aktuelle Filtereinstellung als Filterprofil speichern"));
 
         btnNewFilter.setOnAction(a -> newFilter());
-        btnNewFilter.setGraphic(P2IconFactory.P2ICON.P2_OWN_FILTER_NEW.getFontIcon());
+        btnNewFilter.setGraphic(P2IconFactory.P2ICON.P2_BTN_OWN_FILTER_NEW.getFontIcon());
         btnNewFilter.setText("");
         btnNewFilter.setTooltip(new Tooltip("Aktuelle Filtereinstellung als neues Filterprofil anlegen"));
     }
@@ -143,7 +143,7 @@ public class StationFilterControllerProfiles extends VBox {
         final MenuItem miReset = new MenuItem("alle Filterprofile wieder herstellen");
         miReset.setOnAction(e -> resetFilter());
 
-        mbFilterTools.setGraphic(P2IconFactory.P2ICON.P2_TAB_MENU.getFontIcon());
+        mbFilterTools.setGraphic(P2IconFactory.P2ICON.P2__TAB_MENU.getFontIcon());
         mbFilterTools.getItems().addAll(miLoad, miRename, miDel, miDelAll, miSave, miNew, /*miAbo,*/ new SeparatorMenuItem(), miReset);
         mbFilterTools.setTooltip(new Tooltip("Gespeicherte Filterprofile bearbeiten"));
 

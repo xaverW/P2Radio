@@ -89,7 +89,7 @@ public class PaneSetData extends TitledPane {
         this.setMaxHeight(Double.MAX_VALUE);
 
         btnFile.setOnAction(event -> P2DirFileChooser.FileChooserOpenFile(ProgData.getInstance().primaryStage, txtProgPath));
-        btnFile.setGraphic(P2IconFactory.P2ICON.BTN_OPEN_DIR.getFontIcon());
+        btnFile.setGraphic(P2IconFactory.P2ICON.P2_BTN_OPEN_DIR.getFontIcon());
         btnFile.setTooltip(new Tooltip("Ein Programm zum verarbeiten der URL auswählen"));
 
         txtProgPath.textProperty().addListener((observable, oldValue, newValue) -> {

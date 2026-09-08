@@ -112,7 +112,7 @@ public class PanePath {
         btnFile.setOnAction(event -> {
             P2DirFileChooser.FileChooserOpenFile(stage, txtPlayer);
         });
-        btnFile.setGraphic(P2IconFactory.P2ICON.BTN_OPEN_DIR.getFontIcon());
+        btnFile.setGraphic(P2IconFactory.P2ICON.P2_BTN_OPEN_DIR.getFontIcon());
         btnFile.setTooltip(new Tooltip("Programmdatei auswählen"));
         final Button btnHelp = P2Button.helpButton(stage,
                 "Videoplayer", HelpText.PROG_PATHS);
