@@ -74,7 +74,7 @@ public class StationInfoDialogController extends P2DialogExtra {
 
     public void toggleShowInfo() {
         if (getStage().isShowing()) {
-            hide();
+            close();
         } else {
             showStationInfo();
         }
@@ -91,13 +91,8 @@ public class StationInfoDialogController extends P2DialogExtra {
 
     @Override
     public void close() {
-        super.close();
-    }
-
-    @Override
-    public void hide() {
         super.saveDialog();
-        super.hide();
+        super.close();
     }
 
     @Override
@@ -107,7 +102,7 @@ public class StationInfoDialogController extends P2DialogExtra {
                 P2GuiTools.getVDistance(10), btnStart, btnStop);
 
         addOkButton(btnOk);
-        btnOk.setOnAction(a -> hide());
+        btnOk.setOnAction(a -> close());
 
         btnAct.setOnAction(e -> {
             if (ProgConfig.SYSTEM_SMALL_RADIO.getValue()) {
