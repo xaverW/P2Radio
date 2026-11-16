@@ -14,26 +14,25 @@
  * not, see <http://www.gnu.org/licenses/>.
  */
 
-.btnToolBar{
-    -fx-padding: 5;
-    -fx-border-radius: 50;
-    -fx-background-radius: 50;
-    -fx-background-color: -pBackgroundColor;
-    -fx-font-weight: normal;
+
+.root{
 }
-.btnToolBar:focused{
-    -fx-padding: 5;
-    -fx-border-width: 1;
+
+/* ist der abgesetzten Bereich im Download Dialog*/
+.downloadDialog {
+    -fx-background-color: gainsboro;
 }
-.btnToolBar:hover{
-    -fx-padding: 4;
-    -fx-border-width: 2px;
+
+/* Pane im Filter-Pane */
+.extra-pane-filter {
+    -fx-background-color: -style-extra-pane-color;
+   /* -fx-border-width: 1 0 0 0; *//* makes really one-pixel-border *//*
+    -fx-border-color: #939a9f;*/
 }
-.btnToolBar:focused:hover{
-    -fx-padding: 4;
-    -fx-border-width: 2px;
- }
-.btnToolBar:pressed:focused:hover{
-    -fx-padding: 4;
-    -fx-border-width: 2px;
+
+/* Add-Download/Abo-Dialog */
+.checkBoxAll:selected .mark {
+    -fx-background-color: -pGuiColor;
 }
+
+

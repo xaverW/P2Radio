@@ -30,8 +30,8 @@ import de.p2tools.p2radio.controller.config.ProgData;
 import de.p2tools.p2radio.controller.config.ProgInfos;
 import de.p2tools.p2radio.controller.data.ImportSetDataFactory;
 import de.p2tools.p2radio.controller.data.SetDataList;
-import de.p2tools.p2radio.gui.startdialog.StartDialogController;
 import de.p2tools.p2radio.controller.filter.storedfilter.InitStoredFilter;
+import de.p2tools.p2radio.gui.startdialog.StartDialogController;
 import javafx.application.Platform;
 
 import java.nio.file.Files;
@@ -83,19 +83,13 @@ public class ProgStartBeforeGui {
                 ProgConfig.SYSTEM_CSS_ADDER,
 
                 new String[]{
-                        "de/p2tools/p2radio/css/mtfx.css",
-                        "de/p2tools/p2radio/css/pFuncBtn.css",
-                        "de/p2tools/p2radio/css/pFuncMenu.css",
+                        "de/p2tools/p2radio/css/p2radio.css",
                         "de/p2tools/p2radio/css/pFuncTitleBar.css",
-                        "de/p2tools/p2radio/css/pFuncTable.css",
-                        "de/p2tools/p2radio/css/pFuncToolBar.css",
-                        "de/p2tools/p2radio/css/pFuncTips.css",
-                        "de/p2tools/p2radio/css/pFuncStartDialog.css",
                         "de/p2tools/p2radio/css/smallGui.css"
                 },
 
                 new String[]{
-                        "de/p2tools/p2radio/css/mtfx-dark.css",
+                        "de/p2tools/p2radio/css/p2radio-dark.css",
                         "de/p2tools/p2radio/css/smallGui-dark.css"
                 },
 
